@@ -24,7 +24,9 @@ The environment provides practical experience in designing, deploying, securing,
 
 My cybersecurity initiatives include developing a Purple Team environment that combines Kali Linux-based offensive security testing with defensive monitoring, threat detection, and automated response through Wazuh. Security testing is limited to authorized, controlled environments.
 ### 🛡️ Cerberus — Cyber Defense Grid
-
+<p align="center">
+  <img src="cerberus-emblem.png" width="140" alt="Cerberus - Cyber Defense Guardian">
+</p>
 *Hermes Cyber Defense Division*
 
 Cerberus is a dedicated cybersecurity operations environment designed to centralize infrastructure security monitoring, threat detection, network intelligence, and incident response visualization.
