@@ -21,6 +21,23 @@ Hermes is my continuously evolving, self-hosted technology ecosystem and hands-o
 The environment provides practical experience in designing, deploying, securing, monitoring, and maintaining interconnected systems and services.
 
 My cybersecurity initiatives include developing a Purple Team environment that combines Kali Linux-based offensive security testing with defensive monitoring, threat detection, and automated response through Wazuh. Security testing is limited to authorized, controlled environments.
+### 🛡️ Cerberus — Cyber Defense Grid
+
+*Hermes Cyber Defense Division*
+
+Cerberus is a dedicated cybersecurity operations environment designed to centralize infrastructure security monitoring, threat detection, network intelligence, and incident response visualization.
+
+The project incorporates Wazuh SIEM/XDR, Wireshark traffic analysis, endpoint security monitoring, and authorized Purple Team experimentation. Its custom security operations dashboard is under active development.
+
+**Motto:** Master the Shadow. Guard the Gate.
+
+[Explore the Cerberus Defense Grid](https://arishrustami.github.io/cerberus-dashboard/)
+
+### ⚙️ Hermes — Infrastructure Resilience & Service Availability
+
+Hermes incorporates a custom service-status and maintenance interface designed to communicate infrastructure disruptions, service unavailability, and planned maintenance.
+
+Automated health checks support dynamic status reporting and the restoration of normal application access when service conditions permit. This initiative demonstrates practical experience in service reliability, fault handling, infrastructure monitoring, and operational continuity.
 
 Hermes also hosts **Thoth**, a custom educational technology platform, alongside smart home automation, physical security systems, multimedia services, and infrastructure management applications.
 
