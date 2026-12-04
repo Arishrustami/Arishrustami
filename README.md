@@ -99,7 +99,7 @@ I use AI-assisted software development as part of my learning and engineering wo
 |:---:|---|---|---|
 | [<img src="badges/comptia-a.png" width="100" alt="CompTIA A+">](https://www.credly.com/users/arish-rustami) | CompTIA A+ ce (220-1201 & 220-1202) | CompTIA | Nov 29, 2026 |
 | [<img src="badges/lpi-linux.png" width="100" alt="Linux Essentials">](https://lpi.org/v/LPI000695366/xqranhpxkb) | Linux Essentials | Linux Professional Institute | Jul 2, 2026 |
-| ![ITIL 4](https://img.shields.io/badge/ITIL_4-Foundation-7952B3?style=flat-square) | ITIL 4 Foundation in IT Service Management | PeopleCert | Aug 12, 2026 |
+| [<img src="badges/itil4-foundation.png" width="100" alt="ITIL 4 Foundation">](https://www.peoplecert.org/public-profile?ed=XCHu3ZqUTNIn7z6o0tla9FdlBi4r581Q) | ITIL 4 Foundation in IT Service Management | PeopleCert | Aug 12, 2026 |
 
 CompTIA A+ expires November 29, 2029; ITIL 4 Foundation renewal is due August 12, 2029.
 
