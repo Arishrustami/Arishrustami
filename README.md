@@ -15,7 +15,9 @@ At the center of my practical experience is **Hermes**, my self-hosted infrastru
 I am currently studying CompTIA Network+ and expanding my knowledge of network security and AWS cloud architecture. My long-term goal is to design secure, scalable, reliable, and intelligent technology solutions.
 
 ## 🖥️ Hermes — Personal Infrastructure & Engineering Lab
-
+<p align="center">
+  <img src="Emerald%20Hermes%20Network%20Emblem.png" width="200" alt="Hermes - Home Infrastructure Node">
+</p>
 Hermes is my continuously evolving, self-hosted technology ecosystem and hands-on engineering laboratory, integrating enterprise networking, Linux systems administration, cybersecurity, software engineering, smart home automation, and artificial intelligence.
 
 The environment provides practical experience in designing, deploying, securing, monitoring, and maintaining interconnected systems and services.
