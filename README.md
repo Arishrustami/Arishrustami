@@ -43,6 +43,8 @@ Hermes incorporates a custom service-status and maintenance interface designed t
 
 Automated health checks support dynamic status reporting and the restoration of normal application access when service conditions permit. This initiative demonstrates practical experience in service reliability, fault handling, infrastructure monitoring, and operational continuity.
 
+[Explore Hermes Service Availability & Maintenance](https://github.com/Arishrustami/hermes-availability)
+
 Hermes also hosts **Thoth**, a custom educational technology platform, alongside smart home automation, physical security systems, multimedia services, and infrastructure management applications.
 
 Through Hermes, I continuously translate theoretical knowledge into practical engineering experience while exploring new technologies and developing secure, reliable, and scalable solutions.
