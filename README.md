@@ -22,7 +22,7 @@ I favor incremental development: establish a foundation, test assumptions, prese
 
 ## Engineering portfolio
 
-> Hermes connects. Argus observes. Cerberus protects. Thoth teaches. FORGE plans. Arkepolo evolves.
+> Hermes connects. Argus observes. Cerberus protects. Thoth teaches. FORGE builds. FINANCE plans. Arkepolo evolves.
 
 | Flagship project | Focus | Development stage |
 | --- | --- | --- |
@@ -42,7 +42,7 @@ Hermes is my privately managed infrastructure environment, designed to bring com
 
 The ecosystem brings together centralized service visibility, self-hosted applications, private file and media services, data protection, smart-home integration, and administrative workflows. Its design favors specialized services that can evolve independently while sharing a common infrastructure foundation.
 
-Current development includes improving service availability, backup and recovery practices, infrastructure automation, and application management. Its specialized divisions extend the infrastructure into cybersecurity, network intelligence, education and financial organization.
+Current development includes improving service availability, backup and recovery practices, infrastructure automation, and application management. Its specialized divisions extend the infrastructure into cybersecurity, network intelligence, education, practical engineering and financial organization.
 
 Future directions include hybrid cloud architectures, selective network routing through a global gateway, remote infrastructure control, and stronger network segmentation. The long-term objective is an environment that can be managed, understood, and recovered without depending on a single application or external provider.
 
@@ -50,7 +50,7 @@ Future directions include hybrid cloud architectures, selective network routing 
 
 </details>
 
-The following four initiatives are specialized divisions of **Hermes Home Node**, sharing its infrastructure foundation while retaining distinct responsibilities and identities.
+The following five initiatives are specialized divisions of **Hermes Home Node**, sharing its infrastructure foundation while retaining distinct responsibilities and identities.
 
 #### Cerberus — Defense Grid
 
@@ -105,18 +105,49 @@ Future work includes adaptive learning, mastery-based progression and more indiv
 
 </details>
 
-#### FORGE — Financial Management
+#### FORGE — Hands-on Engineering & Experimentation
 
-<p align="center"><img src="assets/portfolio/forge.png" alt="FORGE finance, accounting, goals and investments emblem" width="230"></p>
+<p align="center"><img src="assets/portfolio/forge.png" alt="FORGE practical engineering and experimentation emblem" width="260"></p>
+
+**Turning curiosity into tangible creation.**
+
+FORGE is the hands-on engineering and experimentation division of Hermes Home Node. It brings practical STEM learning, electronics, robotics, embedded systems, computing-related projects and prototyping into a dedicated environment for learning through creation.
+
+<details>
+
+<summary><b>Explore practical engineering and development</b></summary>
+
+FORGE emphasizes designing, assembling, testing, troubleshooting and improving real projects rather than relying exclusively on theoretical instruction.
+
+Current development includes a structured inventory of electronic components, sensors, equipment and engineering materials, alongside practical project organization.
+
+A developing seven-level progression framework explores increasingly advanced engineering skills, practical achievements and project-based experimentation.
+
+Future directions include microcontrollers, robotic mechanisms, automation, applied physics, hardware-software integration and more advanced prototyping.
+
+Thoth provides structured educational experiences; FORGE complements it through practical experimentation and building.
+
+</details>
+
+#### FINANCE — Personal Financial Management
+
+<p align="center"><img src="assets/portfolio/finance.png" alt="FINANCE personal financial management emblem" width="260"></p>
 
 **Turning financial information into purposeful decisions.**
 
-FORGE is the financial organization initiative within Hermes, designed to bring accounts, obligations, financial goals and planning into a coherent private environment. Its purpose is to make financial responsibilities visible and understandable while encouraging informed, deliberate decision-making.
+FINANCE is the dedicated financial organization division of Hermes Home Node, designed to bring accounts, obligations, budgeting, financial goals and planning into a coherent private environment.
 
 <details>
+
 <summary><b>Explore the financial architecture and direction</b></summary>
 
-Current development focuses on organizing financial information, tracking obligations and improving visibility into available resources. Future directions include deeper accounting workflows, goal tracking, investment overview and planning tools. The design emphasizes privacy, clear records and human oversight rather than autonomous financial decisions.
+Current development includes centralized account visibility, financial obligations, upcoming payments, available resources and personal budgeting workflows.
+
+The developing financial interface emphasizes clear records, accountability, privacy and deliberate human decision-making.
+
+Future directions include deeper accounting workflows, financial forecasting, goal tracking and investment overview.
+
+FINANCE and FORGE are separate divisions with distinct responsibilities, identities and development paths.
 
 </details>
 
@@ -134,7 +165,7 @@ Arkepolo has its own metallic blue visual identity, distinct from the emerald-gr
 
 Arkepolo is an experimental privately operated artificial intelligence system built around four distinct architectural foundations: intelligence, knowledge, memory, and personality. Rather than treating these as one inseparable component, I am exploring how reasoning, organized knowledge, governed memory, and behavioral identity can develop independently and interact through carefully governed interfaces.
 
-The project has reached its first local inference milestone and established an experimental memory governance foundation. Its next challenge is connecting those foundations without sacrificing privacy or architectural independence.
+The project has reached its first local inference milestone and established an experimental memory governance foundation. Current experimental development focuses on controlled intelligence-memory integration without sacrificing privacy or architectural independence.
 
 <details>
 <summary><b>Explore the philosophy, development history and future embodiment</b></summary>
@@ -142,6 +173,11 @@ The project has reached its first local inference milestone and established an e
 Intelligence concerns reasoning and problem-solving. Knowledge concerns organized information, provenance and factual understanding. Memory concerns the governed preservation, retrieval and correction of approved experiences and contextual information. Personality is envisioned as a distinct domain of identity, preferences, values and behavioral continuity. Perception and action will eventually extend the system beyond textual interaction.
 
 Arkepolo's memory architecture explores provenance, revision history, knowledge relationships, ownership, privacy and accountability. The current development checkpoint, **The Governance of Memory (v0.2.0-alpha.3)**, records 435 passing automated tests. Controlled integration, durable identity, recovery and production readiness remain ongoing work.
+
+Subsequent experimental development has established a controlled local intelligence adapter, with 71 additional automated adapter tests and successful live inference experiments. Together with the existing memory regression suite, 506 automated tests have been verified successfully.
+
+An authorized memory retrieval interface has also been implemented. Integrated memory-informed inference and production deployment remain ongoing development objectives.
+
 
 <p align="center"><img src="assets/portfolio/arkepolo-concept.png" alt="Arkepolo creature-inspired physical design concept" width="420"></p>
 <p align="center"><em>Arkepolo — visual concept for future physical embodiment; not a manufactured prototype.</em></p>
