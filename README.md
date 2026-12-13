@@ -132,14 +132,14 @@ Current development focuses on organizing financial information, tracking obliga
 
 Arkepolo has its own metallic blue visual identity, distinct from the emerald-green Hermes ecosystem.
 
-Arkepolo is an experimental privately operated artificial intelligence system built around a distinction between intelligence, memory, and personality. Rather than treating these as one inseparable component, I am exploring how reasoning, persistent knowledge, and behavioral identity can develop independently and interact through carefully governed interfaces.
+Arkepolo is an experimental privately operated artificial intelligence system built around four distinct architectural foundations: intelligence, knowledge, memory, and personality. Rather than treating these as one inseparable component, I am exploring how reasoning, organized knowledge, governed memory, and behavioral identity can develop independently and interact through carefully governed interfaces.
 
 The project has reached its first local inference milestone and established an experimental memory governance foundation. Its next challenge is connecting those foundations without sacrificing privacy or architectural independence.
 
 <details>
 <summary><b>Explore the philosophy, development history and future embodiment</b></summary>
 
-Intelligence concerns reasoning and problem-solving. Memory concerns the preservation, organization, retrieval and governance of information. Personality is envisioned as a distinct domain of identity, preferences, values and behavioral continuity. Perception and action will eventually extend the system beyond textual interaction.
+Intelligence concerns reasoning and problem-solving. Knowledge concerns organized information, provenance and factual understanding. Memory concerns the governed preservation, retrieval and correction of approved experiences and contextual information. Personality is envisioned as a distinct domain of identity, preferences, values and behavioral continuity. Perception and action will eventually extend the system beyond textual interaction.
 
 Arkepolo's memory architecture explores provenance, revision history, knowledge relationships, ownership, privacy and accountability. The current development checkpoint, **The Governance of Memory (v0.2.0-alpha.3)**, records 435 passing automated tests. Controlled integration, durable identity, recovery and production readiness remain ongoing work.
 
@@ -147,6 +147,24 @@ Arkepolo's memory architecture explores provenance, revision history, knowledge 
 <p align="center"><em>Arkepolo — visual concept for future physical embodiment; not a manufactured prototype.</em></p>
 
 The creature-inspired identity expresses a vision of intelligence that is deliberate, adaptable and protective rather than intimidating. Future research will explore voice, environmental perception, specialized cooperating agents, and physical embodiment. These are development ambitions, not existing autonomous capabilities.
+
+#### Founding intelligence and future descendants
+
+Arkepolo is envisioned as the founding intelligence and parent of future descendant models. Each descendant would retain a documented relationship to its origin while developing its own name, personality, governed memory, and individual history.
+
+A principal motivation for developing descendants is the diversity of human developmental stages and individual needs. Each model would be developed primarily through sustained interaction with one consenting human participant.
+
+Approximately 95% of formative interactions are intended to involve that primary participant. This is a provisional research objective, not a measured result or enforced usage quota.
+
+Daily interactions, approved memories, corrections, and reviewed feedback would inform iterative behavioral development. Individuality must remain compatible with privacy, human independence, age-appropriate safeguards, and accountable engineering.
+
+#### Independent website development
+
+Arkepolo's official website maintains a separate development history, with its founding website checkpoint established at **v7.6.0** on December 13, 2026.
+
+The website documents the project's official visual identity, foundational philosophy, generational research, and proposed applications. Website milestones remain independent of intelligence software releases.
+
+[Explore Arkepolo](https://www.arkepolo.com)
 
 The project's evolution is preserved in its formal development journals: *The First Awakening* and *The Awakening of Memory*.
 
