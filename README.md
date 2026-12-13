@@ -1,153 +1,187 @@
 # Arish Rustami
 
-**Aspiring Cloud Architect | Network Engineering | Cybersecurity | AI & Automation**
+**Cloud & Network Engineering · Cybersecurity · Systems Architecture · Intelligent Systems**
 
-[![Credly](https://img.shields.io/badge/Credly-Digital%20Credentials-F36C21?style=for-the-badge)](https://www.credly.com/users/arish-rustami)
+*Building connected systems with purpose, independence, and resilience.*
 
-## 👨‍💻 About Me & Professional Goals
+[Digital credentials on Credly](https://www.credly.com/users/arish-rustami) · [Hermes](https://hermeshomenode.com)
 
-I am an aspiring Cloud Architect pursuing a Bachelor's degree in Cloud and Network Engineering with a specialization in AWS at Western Governors University.
+## About me
 
-My passion lies in designing, building, securing, and managing technology infrastructure. I develop my technical expertise through hands-on engineering projects, academic studies, professional certifications, and continuous experimentation.
+I am pursuing a Bachelor of Science in Cloud and Network Engineering at Western Governors University, specializing in AWS. My professional direction is cloud architecture, with a particular interest in the intersection of secure infrastructure, distributed systems, software engineering, and intelligent technology.
 
-At the center of my practical experience is **Hermes**, my self-hosted infrastructure lab, where I explore enterprise networking, Linux server administration, cybersecurity, infrastructure automation, application development, and artificial intelligence.
+My background in anthropology and business administration informs how I approach engineering: technology is not simply a collection of tools, but an environment shaped by human needs, organizational decisions, and long-term consequences. I put these ideas into practice through an evolving portfolio of privately managed infrastructure, applications, and research projects.
 
-I am currently studying CompTIA Network+ and expanding my knowledge of network security and AWS cloud architecture. My long-term goal is to design secure, scalable, reliable, and intelligent technology solutions.
+## Engineering philosophy
 
-## 🖥️ Hermes — Personal Infrastructure & Engineering Lab
-<p align="center">
-  <img src="Emerald%20Hermes%20Network%20Emblem.png" width="200" alt="Hermes - Home Infrastructure Node">
-</p>
-Hermes is my continuously evolving, self-hosted technology ecosystem and hands-on engineering laboratory, integrating enterprise networking, Linux systems administration, cybersecurity, software engineering, smart home automation, and artificial intelligence.
+I believe a system should be understood not only by what it does, but by how its parts relate, how it responds to failure, and how responsibly it handles the information entrusted to it.
 
-The environment provides practical experience in designing, deploying, securing, monitoring, and maintaining interconnected systems and services.
+My approach emphasizes **architectural independence, controlled interoperability, privacy, resilience, and human-centered design**. Components should have clear responsibilities and communicate through intentional boundaries rather than depend on unrestricted access to one another. Security should be designed into the foundation, not added after the fact.
 
-My cybersecurity initiatives include developing a Purple Team environment that combines Kali Linux-based offensive security testing with defensive monitoring, threat detection, and automated response through Wazuh. Security testing is limited to authorized, controlled environments.
-### 🛡️ Cerberus — Cyber Defense Grid
-<p align="center">
-  <img src="cerberus-emblem.png" width="140" alt="Cerberus - Cyber Defense Guardian">
-</p>
-*Hermes Cyber Defense Division*
+I favor incremental development: establish a foundation, test assumptions, preserve evidence, and build upon verified milestones. Documentation is part of that process. I want the evolution of a system to remain understandable long after its initial implementation.
 
-Cerberus is a dedicated cybersecurity operations environment designed to centralize infrastructure security monitoring, threat detection, network intelligence, and incident response visualization.
+## Engineering portfolio
 
-The project incorporates Wazuh SIEM/XDR, Wireshark traffic analysis, endpoint security monitoring, and authorized Purple Team experimentation. Its custom security operations dashboard is under active development.
+> Hermes connects. Argus observes. Cerberus protects. Thoth teaches. FORGE builds. Arkepolo evolves.
 
-**Motto:** Master the Shadow. Guard the Gate.
+| Initiative | Focus | Development stage |
+| --- | --- | --- |
+| **Hermes** | Private infrastructure and service integration | Operational, evolving |
+| **Arkepolo** | Independent intelligent systems | Experimental development |
+| **Cerberus** | Defensive cybersecurity | Active development |
+| **Argus** | Network intelligence and infrastructure knowledge | Foundation established |
+| **Thoth** | Educational technology and learning governance | Operational platform, evolving engine |
+| **FORGE** | Electronics, engineering and robotics | Emerging initiative |
 
-[Explore the Cerberus Defense Grid](https://arishrustami.github.io/cerberus-dashboard/)
+### Hermes — Home Infrastructure Node
 
-### ⚙️ Hermes — Infrastructure Resilience & Service Availability
+<p align="center"><img src="assets/portfolio/hermes.png" alt="Hermes Home Infrastructure Node emblem" width="230"></p>
 
-Hermes incorporates a custom service-status and maintenance interface designed to communicate infrastructure disruptions, service unavailability, and planned maintenance.
+**The foundation of a connected digital ecosystem.**
 
-Automated health checks support dynamic status reporting and the restoration of normal application access when service conditions permit. This initiative demonstrates practical experience in service reliability, fault handling, infrastructure monitoring, and operational continuity.
+Hermes is my privately managed infrastructure environment, designed to bring computing, networking, storage, applications and physical devices into a coherent ecosystem. It is an ongoing practical exploration of enterprise-inspired architecture on a personal scale, where operational reliability matters as much as initial deployment.
 
-[Explore Hermes Service Availability & Maintenance](https://github.com/Arishrustami/hermes-availability)
+<details>
+<summary><b>Explore Hermes and its development direction</b></summary>
 
-Hermes also hosts **Thoth**, a custom educational technology platform, alongside smart home automation, physical security systems, multimedia services, and infrastructure management applications.
+The ecosystem brings together centralized service visibility, self-hosted applications, private file and media services, data protection, smart-home integration, and administrative workflows. Its design favors specialized services that can evolve independently while sharing a common infrastructure foundation.
 
-Through Hermes, I continuously translate theoretical knowledge into practical engineering experience while exploring new technologies and developing secure, reliable, and scalable solutions.
+Current development includes improving service availability, backup and recovery practices, infrastructure automation, and application management. A developing financial organization platform explores how personal planning and accountability can be integrated into a private digital environment.
 
-| Engineering domain | Technologies & projects |
-|---|---|
-| Server infrastructure | Ubuntu Server, bare-metal deployment, Linux administration, service management |
-| Enterprise networking | Cisco ISR routers, Catalyst switches, wireless controllers, access points, VLANs |
-| Blue Team security | Wazuh, SIEM/XDR, endpoint monitoring, automated response; YARA pilot |
-| Red & Purple Team security | Kali Linux, authorized penetration testing, attack simulations and detection validation — **in development** |
-| Smart home & IoT | Home Assistant, smart device integration, automation and IoT security |
-| Physical security | Frigate, IP cameras, network video recording |
-| Storage & reliability | RAID 1, backups, UPS monitoring, NUT |
-| Identity & access | SSH, user permissions, isolated development environments |
-| Application hosting | NGINX, Flask, Jellyfin, Samba, Cockpit |
-| Software engineering | Python, JavaScript, HTML, CSS, SQLite, REST APIs; AI-assisted development |
-| DevOps | Git, GitHub, VS Code Remote SSH, controlled deployment and rollback tooling — deployment simulation stage |
-| AI | Self-hosted text-to-speech; local AI and personalized tutoring research |
-| Automation | Bash, Python, systemd, scheduled tasks and automated services |
+Future directions include hybrid cloud architectures, selective network routing through a global gateway, remote infrastructure control, and stronger network segmentation. The long-term objective is an environment that can be managed, understood, and recovered without depending on a single application or external provider.
 
-### Thoth — Educational Technology Platform
+[Hermes project website](https://hermeshomenode.com)
 
-A custom self-hosted learning platform featuring personalized student dashboards, structured courses, adaptive practice, assessments, progress tracking, achievement badges, gamification, and text-to-speech integration. Personalized AI tutoring is an area of ongoing research.
+</details>
 
-## 🛠️ Technical Skills & Technologies
+### Arkepolo — Intelligence in the Making
 
-### Networking & infrastructure
+<p align="center"><img src="assets/portfolio/arkepolo-mark.png" alt="Arkepolo metallic identity mark" width="145"></p>
 
-![Cisco](https://img.shields.io/badge/Cisco-049FD9?style=flat-square&logo=cisco&logoColor=white) ![TCP/IP](https://img.shields.io/badge/TCP%2FIP-334155?style=flat-square) ![VLANs](https://img.shields.io/badge/VLANs-334155?style=flat-square) ![Routing](https://img.shields.io/badge/Routing-334155?style=flat-square) ![Switching](https://img.shields.io/badge/Switching-334155?style=flat-square) ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
+**An independent research project exploring the architecture of evolving intelligence.**
 
-### Systems & cloud
+Arkepolo is an experimental privately operated artificial intelligence system built around a distinction between intelligence, memory, and personality. Rather than treating these as one inseparable component, I am exploring how reasoning, persistent knowledge, and behavioral identity can develop independently and interact through carefully governed interfaces.
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white) ![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square) ![SSH](https://img.shields.io/badge/SSH-334155?style=flat-square)
+The project has reached its first local inference milestone and established an experimental memory governance foundation. Its next challenge is connecting those foundations without sacrificing privacy or architectural independence.
 
-### Cybersecurity
+<details>
+<summary><b>Explore the philosophy, development history and future embodiment</b></summary>
 
-![Wazuh](https://img.shields.io/badge/Wazuh-3F8CFF?style=flat-square) ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white) ![YARA](https://img.shields.io/badge/YARA-334155?style=flat-square) ![SIEM](https://img.shields.io/badge/SIEM-334155?style=flat-square) ![XDR](https://img.shields.io/badge/XDR-334155?style=flat-square)
+Intelligence concerns reasoning and problem-solving. Memory concerns the preservation, organization, retrieval and governance of information. Personality is envisioned as a distinct domain of identity, preferences, values and behavioral continuity. Perception and action will eventually extend the system beyond textual interaction.
 
-### Programming & web technologies
+Arkepolo's memory architecture explores provenance, revision history, knowledge relationships, ownership, privacy and accountability. The current development checkpoint, **The Governance of Memory (v0.2.0-alpha.3)**, records 435 passing automated tests. Controlled integration, durable identity, recovery and production readiness remain ongoing work.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square) ![Flask](https://img.shields.io/badge/Flask-333333?style=flat-square&logo=flask&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![NGINX](https://img.shields.io/badge/NGINX-009639?style=flat-square&logo=nginx&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+<p align="center"><img src="assets/portfolio/arkepolo-concept.png" alt="Arkepolo creature-inspired physical design concept" width="540"></p>
+<p align="center"><em>Arkepolo — visual concept for future physical embodiment; not a manufactured prototype.</em></p>
 
-### DevOps & self-hosted services
+The creature-inspired identity expresses a vision of intelligence that is deliberate, adaptable and protective rather than intimidating. Future research will explore voice, environmental perception, specialized cooperating agents, and physical embodiment. These are development ambitions, not existing autonomous capabilities.
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square) ![Home Assistant](https://img.shields.io/badge/Home_Assistant-18BCF2?style=flat-square&logo=homeassistant&logoColor=white) ![Frigate](https://img.shields.io/badge/Frigate-334155?style=flat-square) ![Jellyfin](https://img.shields.io/badge/Jellyfin-9457EB?style=flat-square&logo=jellyfin&logoColor=white) ![Samba](https://img.shields.io/badge/Samba-334155?style=flat-square)
+The project's evolution is preserved in its formal development journals: *The First Awakening* and *The Awakening of Memory*.
 
-| Experience | Focus |
-|---|---|
-| Hands-on experience | Cisco, Ubuntu, SSH, networking, RAID, NGINX, Flask, SQLite, Wazuh, Home Assistant, Frigate |
-| Actively developing | AWS, Git, GitHub, Python, JavaScript, Bash, YARA, Wireshark, Kali Linux |
-| Areas of exploration | Purple Team operations, local LLMs, AI agents, personalized AI tutors, advanced infrastructure automation |
+</details>
 
-I use AI-assisted software development as part of my learning and engineering workflow.
+### Cerberus — Defense Grid
 
-## 🏆 Professional Certifications & Credentials
+<p align="center"><img src="assets/portfolio/cerberus.png" alt="Cerberus three-headed cyber defense emblem" width="250"></p>
 
-| Badge | Credential | Issuer | Issued |
-|:---:|---|---|---|
-| [<img src="badges/comptia-a.png" width="100" alt="CompTIA A+">](https://www.credly.com/users/arish-rustami) | CompTIA A+ ce (220-1201 & 220-1202) | CompTIA | Nov 29, 2026 |
-| [<img src="badges/lpi-linux.png" width="100" alt="Linux Essentials">](https://lpi.org/v/LPI000695366/xqranhpxkb) | Linux Essentials | Linux Professional Institute | Jul 2, 2026 |
-| [<img src="badges/itil4-foundation.png" width="100" alt="ITIL 4 Foundation">](https://www.peoplecert.org/public-profile?ed=XCHu3ZqUTNIn7z6o0tla9FdlBi4r581Q) | ITIL 4 Foundation in IT Service Management | PeopleCert | Aug 12, 2026 |
+**Master the Shadow. Guard the Gate.**
 
-CompTIA A+ expires November 29, 2029; ITIL 4 Foundation renewal is due August 12, 2029.
+Cerberus is the defensive security initiative within the Hermes ecosystem. It explores how endpoint visibility, network monitoring, security events and operational awareness can be brought together into a coherent defensive environment. Its focus is continuous understanding of security posture rather than dependence on isolated security products.
 
-## 🎖️ Digital Badges & Professional Development
+<details>
+<summary><b>Explore the defensive engineering direction</b></summary>
 
-| Badge | Credential | Issuer | Issued |
-|:---:|---|---|---|
-| [<img src="badges/aws-networking.png" width="90" alt="AWS Networking">](https://www.credly.com/users/arish-rustami) | AWS Educate Getting Started with Networking | AWS Educate | Jul 18, 2026 |
-| [<img src="badges/aws-cloud.png" width="90" alt="AWS Cloud 101">](https://www.credly.com/users/arish-rustami) | AWS Educate Introduction to Cloud 101 | AWS Educate | Jul 14, 2026 |
-| [<img src="badges/aws-ai.png" width="90" alt="AWS Generative AI">](https://www.credly.com/users/arish-rustami) | AWS Educate Introduction to Generative AI | AWS Educate | Jul 14, 2026 |
-| [<img src="badges/ibm-ai.png" width="90" alt="IBM Generative AI">](https://www.credly.com/users/arish-rustami) | Getting Started with Generative AI | IBM SkillsBuild | Jul 25, 2026 |
-| [<img src="badges/google-ai.png" width="90" alt="Google AI Essentials">](https://coursera.org/verify/specialization/JA5MTGF48J8X) | Google AI Essentials V1 | Google / Coursera | Jul 12, 2026 |
-| [<img src="badges/cisco-ai.png" width="90" alt="Cisco Modern AI">](https://www.credly.com/users/arish-rustami) | Introduction to Modern AI | Cisco | Jul 27, 2026 |
-| [<img src="badges/cisco-networking.png" width="90" alt="Cisco Networking Basics">](https://www.credly.com/users/arish-rustami) | Networking Basics | Cisco | Aug 12, 2026 |
-| [<img src="badges/linux-foundation.png" width="90" alt="LFS101">](https://www.credly.com/users/arish-rustami) | LFS101: Introduction to Linux | The Linux Foundation | Sep 22, 2026 |
+The initiative brings together security monitoring, endpoint detection, network traffic analysis and a dedicated security dashboard. Development explores coordinated incident response, defensive automation, vulnerability assessment and controlled Purple Team experimentation within authorized environments.
 
-[View my digital credentials on Credly](https://www.credly.com/users/arish-rustami)
+The long-term vision is a defensive system that helps identify meaningful changes, supports investigation and makes security decisions more understandable. It is a developing laboratory architecture, not a guarantee of protection against every threat.
 
-## 🎓 Education
+</details>
 
-**Bachelor of Science — Cloud and Network Engineering (AWS Track)**  
-Western Governors University | 2026–Present · In progress
+### Argus — Network Intelligence
 
-**Master of Business Administration (MBA)**  
-Western Governors University | April 2025
+**Understanding the network beyond connectivity.**
 
-**Bachelor of Arts — Anthropology (Environmental Sustainability)**  
-Southern New Hampshire University | August 2023 · GPA: 3.929/4.0
+Argus is an infrastructure intelligence initiative focused on turning network information into structured operational knowledge. Its foundation is a centralized inventory and integration architecture intended to describe assets, their relationships and their place within a larger network.
 
-## 🚀 Certification Roadmap
+<details>
+<summary><b>Explore the network intelligence roadmap</b></summary>
 
-| Status | Credential |
-|---|---|
-| ✅ Completed | CompTIA A+ ce |
-| ✅ Completed | LPI Linux Essentials |
-| ✅ Completed | ITIL 4 Foundation |
-| 📚 Currently studying | CompTIA Network+ (N10-009) |
-| 🎯 Future goal | CompTIA Security+ |
-| 🎯 Future goal | Cisco CCNA |
-| 🎯 Future goal | AWS Certified Cloud Practitioner |
-| 🎯 Future goal | AWS Certified Solutions Architect – Associate |
-| 🎯 Future goal | AWS Certified AI Practitioner |
-| 🎯 Future goal | Wireshark certification |
+Future development includes automated asset discovery, topology visualization, configuration awareness, change tracking, and network health analysis. Argus is intended to complement defensive security by making infrastructure easier to understand before decisions are made about it.
 
-**Long-term direction:** Cloud & Network Engineering → Cloud Security & Infrastructure Automation → Cloud Solutions Architecture → Advanced Cloud & AI Infrastructure.
+Argus observes and organizes network knowledge; Cerberus uses security visibility to help defend the environment. Their roles are complementary, not interchangeable.
+
+</details>
+
+### Thoth — Learning Engine
+
+**An architecture for human intellectual development.**
+
+Thoth is an evolving educational technology ecosystem that treats learning as a continuous process of curiosity, practice, mastery and reflection. It combines structured learning paths, interactive educational material, daily practice, achievements and personal responsibilities into a cohesive experience.
+
+<details>
+<summary><b>Explore the educational philosophy and learning architecture</b></summary>
+
+The learning engine is being developed as a centralized foundation for educational events, progression rules and achievement recognition. Its purpose is to make the learning experience consistent across courses and interfaces while preserving a meaningful record of individual development.
+
+The wider platform explores the relationship between knowledge, discipline, motivation and accountability. Curiosity Chronicles encourages exploration; daily practice supports retention; achievement systems recognize progress. A developing learning economy investigates ownership, exchange and incentives, with safeguards and approval mechanisms.
+
+Future work includes adaptive learning, mastery-based progression and more individualized educational experiences. The goal is not simply to reward completion, but to encourage lasting intellectual independence.
+
+</details>
+
+### FORGE — Engineering & Robotics
+
+**Where knowledge becomes something tangible.**
+
+FORGE is an emerging initiative for practical electronics, embedded systems and robotics. Its current foundation is an organized component and equipment inventory, intended to support reproducible experimentation and a structured progression from fundamental circuits to integrated hardware projects.
+
+<details>
+<summary><b>Explore the hardware research direction</b></summary>
+
+The initiative will explore microcontrollers, sensors, actuators, electronic circuits, mechanical design, and hardware-software coordination. It is intended to support hands-on learning as well as longer-term research into physical intelligent systems, including potential future experiments related to Arkepolo's embodiment.
+
+</details>
+
+## Research and future development
+
+My current roadmap connects the projects through several long-term research directions:
+
+- **Infrastructure:** hybrid cloud, distributed services, secure connectivity, automated network management and recovery engineering.
+- **Security:** coordinated defensive monitoring, stronger isolation and privacy-preserving system integration.
+- **Intelligent systems:** governed memory integration, personality architecture, communication, perception and cooperating specialized agents.
+- **Education and hardware:** adaptive learning, achievement governance, interactive skill-development experiments (including the KeyQuest concept), embedded systems and robotics.
+
+These are planned research directions; they are not represented as completed capabilities.
+
+## Technical interests and practical experience
+
+| Discipline | Technologies and areas of focus |
+| --- | --- |
+| Cloud & networking | AWS studies, Cisco routing and switching, network design and segmentation |
+| Systems | Linux, Ubuntu Server, Windows, virtualization, service administration |
+| Security | Wazuh, network analysis, defensive monitoring, access control |
+| Development | Python, JavaScript, HTML, CSS, SQLite, Git |
+| Infrastructure | Docker, NGINX, systemd, RAID, encryption, backup and recovery |
+| Research | Local inference, memory architecture, electronics and robotics |
+
+## Education & professional development
+
+| Education | Institution |
+| --- | --- |
+| BS, Cloud and Network Engineering — AWS (in progress) | Western Governors University |
+| Master of Business Administration | Western Governors University |
+| BA, Anthropology — Environmental Sustainability | Southern New Hampshire University |
+
+**Earned certifications:** CompTIA A+, ITIL 4 Foundation, LPI Linux Essentials.
+
+**Additional learning credentials:** Google AI Essentials, AWS Educate Cloud 101, IBM SkillsBuild Introduction to Cloud.
+
+**Current study direction:** CompTIA Network+, Security+, AWS architecture and Cisco networking.
+
+## Development chronicles
+
+I maintain technical documentation and development journals to preserve architectural decisions, experiments, validation results and the history of each system. Arkepolo's first two volumes, *The First Awakening* and *The Awakening of Memory*, document the transition from a local intelligence foundation to governed memory infrastructure. Selected public documentation may be shared as the projects mature; private operational records remain separate.
+
+## Professional vision
+
+My goal is to become an architect of secure, resilient systems that can evolve without losing their coherence. I want to understand technology across its layers, from physical infrastructure to the applications and intelligent systems that depend on it, and build environments that support human independence, learning and creativity.
