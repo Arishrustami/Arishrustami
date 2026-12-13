@@ -4,7 +4,7 @@
 
 *Building connected systems with purpose, independence, and resilience.*
 
-[Digital credentials on Credly](https://www.credly.com/users/arish-rustami) · [Hermes](https://hermeshomenode.com)
+[Digital credentials on Credly](https://www.credly.com/users/arish-rustami) · [Hermes](https://hermeshomenode.com) · [Arkepolo](https://www.arkepolo.com)
 
 ## About me
 
@@ -22,16 +22,12 @@ I favor incremental development: establish a foundation, test assumptions, prese
 
 ## Engineering portfolio
 
-> Hermes connects. Argus observes. Cerberus protects. Thoth teaches. FORGE builds. Arkepolo evolves.
+> Hermes connects. Argus observes. Cerberus protects. Thoth teaches. FORGE plans. Arkepolo evolves.
 
-| Initiative | Focus | Development stage |
+| Flagship project | Focus | Development stage |
 | --- | --- | --- |
-| **Hermes** | Private infrastructure and service integration | Operational, evolving |
+| **Hermes** | Private infrastructure and specialized service divisions | Operational, evolving |
 | **Arkepolo** | Independent intelligent systems | Experimental development |
-| **Cerberus** | Defensive cybersecurity | Active development |
-| **Argus** | Network intelligence and infrastructure knowledge | Foundation established |
-| **Thoth** | Educational technology and learning governance | Operational platform, evolving engine |
-| **FORGE** | Electronics, engineering and robotics | Emerging initiative |
 
 ### Hermes — Home Infrastructure Node
 
@@ -46,7 +42,7 @@ Hermes is my privately managed infrastructure environment, designed to bring com
 
 The ecosystem brings together centralized service visibility, self-hosted applications, private file and media services, data protection, smart-home integration, and administrative workflows. Its design favors specialized services that can evolve independently while sharing a common infrastructure foundation.
 
-Current development includes improving service availability, backup and recovery practices, infrastructure automation, and application management. A developing financial organization platform explores how personal planning and accountability can be integrated into a private digital environment.
+Current development includes improving service availability, backup and recovery practices, infrastructure automation, and application management. Its specialized divisions extend the infrastructure into cybersecurity, network intelligence, education and financial organization.
 
 Future directions include hybrid cloud architectures, selective network routing through a global gateway, remote infrastructure control, and stronger network segmentation. The long-term objective is an environment that can be managed, understood, and recovered without depending on a single application or external provider.
 
@@ -54,33 +50,9 @@ Future directions include hybrid cloud architectures, selective network routing 
 
 </details>
 
-### Arkepolo — Intelligence in the Making
+The following four initiatives are specialized divisions of **Hermes Home Node**, sharing its infrastructure foundation while retaining distinct responsibilities and identities.
 
-<p align="center"><img src="assets/portfolio/arkepolo-mark.png" alt="Arkepolo metallic identity mark" width="145"></p>
-
-**An independent research project exploring the architecture of evolving intelligence.**
-
-Arkepolo is an experimental privately operated artificial intelligence system built around a distinction between intelligence, memory, and personality. Rather than treating these as one inseparable component, I am exploring how reasoning, persistent knowledge, and behavioral identity can develop independently and interact through carefully governed interfaces.
-
-The project has reached its first local inference milestone and established an experimental memory governance foundation. Its next challenge is connecting those foundations without sacrificing privacy or architectural independence.
-
-<details>
-<summary><b>Explore the philosophy, development history and future embodiment</b></summary>
-
-Intelligence concerns reasoning and problem-solving. Memory concerns the preservation, organization, retrieval and governance of information. Personality is envisioned as a distinct domain of identity, preferences, values and behavioral continuity. Perception and action will eventually extend the system beyond textual interaction.
-
-Arkepolo's memory architecture explores provenance, revision history, knowledge relationships, ownership, privacy and accountability. The current development checkpoint, **The Governance of Memory (v0.2.0-alpha.3)**, records 435 passing automated tests. Controlled integration, durable identity, recovery and production readiness remain ongoing work.
-
-<p align="center"><img src="assets/portfolio/arkepolo-concept.png" alt="Arkepolo creature-inspired physical design concept" width="540"></p>
-<p align="center"><em>Arkepolo — visual concept for future physical embodiment; not a manufactured prototype.</em></p>
-
-The creature-inspired identity expresses a vision of intelligence that is deliberate, adaptable and protective rather than intimidating. Future research will explore voice, environmental perception, specialized cooperating agents, and physical embodiment. These are development ambitions, not existing autonomous capabilities.
-
-The project's evolution is preserved in its formal development journals: *The First Awakening* and *The Awakening of Memory*.
-
-</details>
-
-### Cerberus — Defense Grid
+#### Cerberus — Defense Grid
 
 <p align="center"><img src="assets/portfolio/cerberus.png" alt="Cerberus three-headed cyber defense emblem" width="250"></p>
 
@@ -97,7 +69,9 @@ The long-term vision is a defensive system that helps identify meaningful change
 
 </details>
 
-### Argus — Network Intelligence
+#### Argus — Network Intelligence
+
+<p align="center"><img src="assets/portfolio/argus.png" alt="Argus Hermes Home Node emblem" width="230"></p>
 
 **Understanding the network beyond connectivity.**
 
@@ -112,7 +86,9 @@ Argus observes and organizes network knowledge; Cerberus uses security visibilit
 
 </details>
 
-### Thoth — Learning Engine
+#### Thoth — Learning Path
+
+<p align="center"><img src="assets/portfolio/thoth.png" alt="Thoth Learning Path emblem" width="230"></p>
 
 **An architecture for human intellectual development.**
 
@@ -129,16 +105,50 @@ Future work includes adaptive learning, mastery-based progression and more indiv
 
 </details>
 
-### FORGE — Engineering & Robotics
+#### FORGE — Financial Management
 
-**Where knowledge becomes something tangible.**
+<p align="center"><img src="assets/portfolio/forge.png" alt="FORGE finance, accounting, goals and investments emblem" width="230"></p>
 
-FORGE is an emerging initiative for practical electronics, embedded systems and robotics. Its current foundation is an organized component and equipment inventory, intended to support reproducible experimentation and a structured progression from fundamental circuits to integrated hardware projects.
+**Turning financial information into purposeful decisions.**
+
+FORGE is the financial organization initiative within Hermes, designed to bring accounts, obligations, financial goals and planning into a coherent private environment. Its purpose is to make financial responsibilities visible and understandable while encouraging informed, deliberate decision-making.
 
 <details>
-<summary><b>Explore the hardware research direction</b></summary>
+<summary><b>Explore the financial architecture and direction</b></summary>
 
-The initiative will explore microcontrollers, sensors, actuators, electronic circuits, mechanical design, and hardware-software coordination. It is intended to support hands-on learning as well as longer-term research into physical intelligent systems, including potential future experiments related to Arkepolo's embodiment.
+Current development focuses on organizing financial information, tracking obligations and improving visibility into available resources. Future directions include deeper accounting workflows, goal tracking, investment overview and planning tools. The design emphasizes privacy, clear records and human oversight rather than autonomous financial decisions.
+
+</details>
+
+---
+
+### Arkepolo — Intelligence in the Making
+
+<p align="center"><img src="assets/portfolio/arkepolo-mark.png" alt="Arkepolo metallic blue identity mark" width="145"></p>
+
+**An independent research project exploring the architecture of evolving intelligence.**
+
+[Arkepolo project website](https://www.arkepolo.com)
+
+Arkepolo has its own metallic blue visual identity, distinct from the emerald-green Hermes ecosystem.
+
+Arkepolo is an experimental privately operated artificial intelligence system built around a distinction between intelligence, memory, and personality. Rather than treating these as one inseparable component, I am exploring how reasoning, persistent knowledge, and behavioral identity can develop independently and interact through carefully governed interfaces.
+
+The project has reached its first local inference milestone and established an experimental memory governance foundation. Its next challenge is connecting those foundations without sacrificing privacy or architectural independence.
+
+<details>
+<summary><b>Explore the philosophy, development history and future embodiment</b></summary>
+
+Intelligence concerns reasoning and problem-solving. Memory concerns the preservation, organization, retrieval and governance of information. Personality is envisioned as a distinct domain of identity, preferences, values and behavioral continuity. Perception and action will eventually extend the system beyond textual interaction.
+
+Arkepolo's memory architecture explores provenance, revision history, knowledge relationships, ownership, privacy and accountability. The current development checkpoint, **The Governance of Memory (v0.2.0-alpha.3)**, records 435 passing automated tests. Controlled integration, durable identity, recovery and production readiness remain ongoing work.
+
+<p align="center"><img src="assets/portfolio/arkepolo-concept.png" alt="Arkepolo creature-inspired physical design concept" width="420"></p>
+<p align="center"><em>Arkepolo — visual concept for future physical embodiment; not a manufactured prototype.</em></p>
+
+The creature-inspired identity expresses a vision of intelligence that is deliberate, adaptable and protective rather than intimidating. Future research will explore voice, environmental perception, specialized cooperating agents, and physical embodiment. These are development ambitions, not existing autonomous capabilities.
+
+The project's evolution is preserved in its formal development journals: *The First Awakening* and *The Awakening of Memory*.
 
 </details>
 
@@ -149,7 +159,7 @@ My current roadmap connects the projects through several long-term research dire
 - **Infrastructure:** hybrid cloud, distributed services, secure connectivity, automated network management and recovery engineering.
 - **Security:** coordinated defensive monitoring, stronger isolation and privacy-preserving system integration.
 - **Intelligent systems:** governed memory integration, personality architecture, communication, perception and cooperating specialized agents.
-- **Education and hardware:** adaptive learning, achievement governance, interactive skill-development experiments (including the KeyQuest concept), embedded systems and robotics.
+- **Education and hardware:** adaptive learning, achievement governance, interactive skill-development experiments (including the KeyQuest concept), embedded systems and robotics, including an emerging component inventory for practical experimentation.
 
 These are planned research directions; they are not represented as completed capabilities.
 
