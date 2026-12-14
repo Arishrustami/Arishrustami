@@ -119,9 +119,32 @@ FORGE is the hands-on engineering and experimentation division of Hermes Home No
 
 FORGE emphasizes designing, assembling, testing, troubleshooting and improving real projects rather than relying exclusively on theoretical instruction.
 
-Current development includes a structured inventory of electronic components, sensors, equipment and engineering materials, alongside practical project organization.
+**Foundation milestone — v3.1.0, December 13, 2026**
 
-A developing seven-level progression framework explores increasingly advanced engineering skills, practical achievements and project-based experimentation.
+FORGE has established its independent STEM Discovery
+Lab foundation, preserved in a dedicated private
+source repository and versioned release.
+
+The foundation introduces a structured engineering
+component inventory, practical project organization,
+personalized engineering workshops, an expandable
+STEM project catalogue, and a dedicated personal
+AI Bot project pathway.
+
+Its development interface includes an animated
+holographic mascot, a junior learning pathway,
+seven engineering achievement crests, and integrated
+navigation between the discovery lab and inventory.
+
+A seven-level progression framework establishes
+a direction for increasingly advanced engineering skills,
+practical achievements and project-based experimentation.
+
+The foundation release contains 23 tracked files.
+JavaScript syntax, deployment consistency and selected
+privacy exclusions were verified. Comprehensive functional
+validation and permanent integration with Thoth's
+achievement engine remain future development work.
 
 Future directions include microcontrollers, robotic mechanisms, automation, applied physics, hardware-software integration and more advanced prototyping.
 
@@ -141,11 +164,43 @@ FINANCE is the dedicated financial organization division of Hermes Home Node, de
 
 <summary><b>Explore the financial architecture and direction</b></summary>
 
-Current development includes centralized account visibility, financial obligations, upcoming payments, available resources and personal budgeting workflows.
+**Foundation milestone — v1.0.0-alpha.1, December 13, 2026**
 
-The developing financial interface emphasizes clear records, accountability, privacy and deliberate human decision-making.
+FINANCE has established an independent, versioned
+financial software foundation in a dedicated private
+source repository.
 
-Future directions include deeper accounting workflows, financial forecasting, goal tracking and investment overview.
+The foundation includes five reusable engineering modules:
+
+- Integer-cent financial calculations and credit metrics.
+- Chronological financial forecasting and funding gaps.
+- Recurring financial obligations.
+- Explicit transaction reconciliation.
+- Paired internal account transfers.
+
+These modules are connected through a validated local
+configuration boundary, a read-only synthetic API,
+and a responsive development dashboard.
+
+The founding release records **190 passing automated
+tests**, 31 tracked files, 3,572 JavaScript and test lines,
+and zero external npm dependencies.
+
+Official branding, desktop browser rendering, source
+integrity and automated privacy screening were verified.
+
+The released foundation is deliberately separated from
+the existing private household financial application.
+It contains synthetic financial records exclusively.
+
+Future development includes authenticated production
+interfaces, live financial provider integration,
+comprehensive credit reporting, deeper accounting
+workflows, financial goal tracking and investment overview.
+
+The current alpha foundation is not a production
+replacement for the existing household application
+and does not initiate financial transactions.
 
 FINANCE and FORGE are separate divisions with distinct responsibilities, identities and development paths.
 
