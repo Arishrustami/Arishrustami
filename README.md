@@ -12,14 +12,6 @@ I am pursuing a Bachelor of Science in Cloud and Network Engineering at Western 
 
 My background in anthropology and business administration informs how I approach engineering: technology is not simply a collection of tools, but an environment shaped by human needs, organizational decisions, and long-term consequences. I put these ideas into practice through an evolving portfolio of privately managed infrastructure, applications, and research projects.
 
-## Engineering philosophy
-
-I believe a system should be understood not only by what it does, but by how its parts relate, how it responds to failure, and how responsibly it handles the information entrusted to it.
-
-My approach emphasizes **architectural independence, controlled interoperability, privacy, resilience, and human-centered design**. Components should have clear responsibilities and communicate through intentional boundaries rather than depend on unrestricted access to one another. Security should be designed into the foundation, not added after the fact.
-
-I favor incremental development: establish a foundation, test assumptions, preserve evidence, and build upon verified milestones. Documentation is part of that process. I want the evolution of a system to remain understandable long after its initial implementation.
-
 ## Engineering portfolio
 
 > Hermes connects. Argus observes. Cerberus protects. Thoth teaches. FORGE builds. FINANCE plans. Arkepolo evolves.
@@ -52,23 +44,6 @@ Future directions include hybrid cloud architectures, selective network routing 
 
 The following five initiatives are specialized divisions of **Hermes Home Node**, sharing its infrastructure foundation while retaining distinct responsibilities and identities.
 
-#### Cerberus — Defense Grid
-
-<p align="center"><img src="assets/portfolio/cerberus.png" alt="Cerberus three-headed cyber defense emblem" width="250"></p>
-
-**Master the Shadow. Guard the Gate.**
-
-Cerberus is the defensive security initiative within the Hermes ecosystem. It explores how endpoint visibility, network monitoring, security events and operational awareness can be brought together into a coherent defensive environment. Its focus is continuous understanding of security posture rather than dependence on isolated security products.
-
-<details>
-<summary><b>Explore the defensive engineering direction</b></summary>
-
-The initiative brings together security monitoring, endpoint detection, network traffic analysis and a dedicated security dashboard. Development explores coordinated incident response, defensive automation, vulnerability assessment and controlled Purple Team experimentation within authorized environments.
-
-The long-term vision is a defensive system that helps identify meaningful changes, supports investigation and makes security decisions more understandable. It is a developing laboratory architecture, not a guarantee of protection against every threat.
-
-</details>
-
 #### Argus — Network Intelligence
 
 <p align="center"><img src="assets/portfolio/argus.png" alt="Argus Hermes Home Node emblem" width="230"></p>
@@ -83,6 +58,23 @@ Argus is an infrastructure intelligence initiative focused on turning network in
 Future development includes automated asset discovery, topology visualization, configuration awareness, change tracking, and network health analysis. Argus is intended to complement defensive security by making infrastructure easier to understand before decisions are made about it.
 
 Argus observes and organizes network knowledge; Cerberus uses security visibility to help defend the environment. Their roles are complementary, not interchangeable.
+
+</details>
+
+#### Cerberus — Defense Grid
+
+<p align="center"><img src="assets/portfolio/cerberus.png" alt="Cerberus three-headed cyber defense emblem" width="250"></p>
+
+**Master the Shadow. Guard the Gate.**
+
+Cerberus is the defensive security initiative within the Hermes ecosystem. It explores how endpoint visibility, network monitoring, security events and operational awareness can be brought together into a coherent defensive environment. Its focus is continuous understanding of security posture rather than dependence on isolated security products.
+
+<details>
+<summary><b>Explore the defensive engineering direction</b></summary>
+
+The initiative brings together security monitoring, endpoint detection, network traffic analysis and a dedicated security dashboard. Development explores coordinated incident response, defensive automation, vulnerability assessment and controlled Purple Team experimentation within authorized environments.
+
+The long-term vision is a defensive system that helps identify meaningful changes, supports investigation and makes security decisions more understandable. It is a developing laboratory architecture, not a guarantee of protection against every threat.
 
 </details>
 
@@ -261,16 +253,64 @@ The project's evolution is preserved in its formal development journals: *The Fi
 
 </details>
 
-## Research and future development
+## Recent engineering milestones
 
-My current roadmap connects the projects through several long-term research directions:
+**Development update — December 17, 2026**
 
-- **Infrastructure:** hybrid cloud, distributed services, secure connectivity, automated network management and recovery engineering.
-- **Security:** coordinated defensive monitoring, stronger isolation and privacy-preserving system integration.
-- **Intelligent systems:** governed memory integration, personality architecture, communication, perception and cooperating specialized agents.
-- **Education and hardware:** adaptive learning, achievement governance, interactive skill-development experiments (including the KeyQuest concept), embedded systems and robotics, including an emerging component inventory for practical experimentation.
+### Hermes — Infrastructure and operational resilience
 
-These are planned research directions; they are not represented as completed capabilities.
+- Expanded system-health visibility and administrative monitoring.
+- Continued development of backup, recovery, encryption and
+  service-management practices.
+- Maintained private, self-hosted application infrastructure
+  with controlled network access.
+
+### Argus and Cerberus — Network intelligence and defense
+
+- Continued development of network inventory, infrastructure
+  awareness and centralized security visibility.
+- Validated selected automated endpoint-response workflows
+  within an authorized laboratory environment.
+
+### Thoth — Centralized learning architecture
+
+- Developed centralized educational progression and
+  achievement-governance mechanisms.
+- Extended daily practice, responsibilities and structured
+  learning workflows.
+
+### FORGE — Practical engineering
+
+- Expanded the engineering component inventory and robotics
+  learning environment.
+- Established a seven-level engineering progression pathway.
+- Continued practical AI Bot project development and
+  integration with the wider educational ecosystem.
+
+### FINANCE — Interactive financial software
+
+- Implemented authenticated account-balance reconciliation.
+- Developed local receipt OCR, suggested item categorization,
+  duplicate detection and persistent receipt records.
+- Added balance-adjustment safeguards and funding projections.
+- Established secure mobile HTTPS access.
+- Verified automated regression tests for financial
+  calculations, duplicate detection and persistence.
+
+The interactive V2 module is preserved in a private source
+repository. Receipt recognition remains experimental and
+requires human verification.
+
+### Arkepolo — Intelligent systems research
+
+- Continued experimental intelligence-memory integration.
+- Extended governed memory research and controlled local
+  intelligence development.
+- Preserved private architectural implementations and
+  maintained independent development history.
+
+These milestones describe implemented or ongoing engineering
+work. They do not imply commercial or production readiness.
 
 ## Technical interests and practical experience
 
@@ -296,6 +336,25 @@ These are planned research directions; they are not represented as completed cap
 **Additional learning credentials:** Google AI Essentials, AWS Educate Cloud 101, IBM SkillsBuild Introduction to Cloud.
 
 **Current study direction:** CompTIA Network+, Security+, AWS architecture and Cisco networking.
+
+## Engineering philosophy
+
+I believe a system should be understood not only by what it does, but by how its parts relate, how it responds to failure, and how responsibly it handles the information entrusted to it.
+
+My approach emphasizes **architectural independence, controlled interoperability, privacy, resilience, and human-centered design**. Components should have clear responsibilities and communicate through intentional boundaries rather than depend on unrestricted access to one another. Security should be designed into the foundation, not added after the fact.
+
+I favor incremental development: establish a foundation, test assumptions, preserve evidence, and build upon verified milestones. Documentation is part of that process. I want the evolution of a system to remain understandable long after its initial implementation.
+
+## Research and future development
+
+My current roadmap connects the projects through several long-term research directions:
+
+- **Infrastructure:** hybrid cloud, distributed services, secure connectivity, automated network management and recovery engineering.
+- **Security:** coordinated defensive monitoring, stronger isolation and privacy-preserving system integration.
+- **Intelligent systems:** governed memory integration, personality architecture, communication, perception and cooperating specialized agents.
+- **Education and hardware:** adaptive learning, achievement governance, interactive skill-development experiments (including the KeyQuest concept), embedded systems and robotics, including an emerging component inventory for practical experimentation.
+
+These are planned research directions; they are not represented as completed capabilities.
 
 ## Development chronicles
 
