@@ -6,6 +6,8 @@
 
 [Digital credentials on Credly](https://www.credly.com/users/arish-rustami) · [Hermes](https://hermeshomenode.com) · [Arkepolo](https://www.arkepolo.com)
 
+**Public development journals:** [Hermes Home Node](https://github.com/Arishrustami/hermes-home-node) · [Arkepolo](https://github.com/Arishrustami/arkepolo-public)
+
 ## About me
 
 I am pursuing a Bachelor of Science in Cloud and Network Engineering at Western Governors University, specializing in AWS. My professional direction is cloud architecture, with a particular interest in the intersection of secure infrastructure, distributed systems, software engineering, and intelligent technology.
