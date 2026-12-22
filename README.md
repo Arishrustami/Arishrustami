@@ -2,9 +2,9 @@
 
 **Cloud & Network Engineering · Cybersecurity · Systems Architecture · Intelligent Systems**
 
-*Building connected systems with purpose, independence, and resilience.*
+I founded [Arkepolo](https://arkepolo.com/founder.html), a personal AI and robotics research project, and [Hermes Home Node](https://hermeshomenode.com), a self-hosted infrastructure project.
 
-[Digital credentials on Credly](https://www.credly.com/users/arish-rustami) · [Hermes](https://hermeshomenode.com) · [Arkepolo](https://www.arkepolo.com)
+[Digital credentials on Credly](https://www.credly.com/users/arish-rustami) · [Hermes](https://hermeshomenode.com) · [Arkepolo](https://arkepolo.com/)
 
 **Public development journals:** [Hermes Home Node](https://github.com/Arishrustami/hermes-home-node) · [Arkepolo](https://github.com/Arishrustami/arkepolo-public)
 
@@ -21,7 +21,7 @@ My background in anthropology and business administration informs how I approach
 | Flagship project | Focus | Development stage |
 | --- | --- | --- |
 | **Hermes** | Private infrastructure and specialized service divisions | Operational, evolving |
-| **Arkepolo** | Independent intelligent systems | Experimental development |
+| **[Arkepolo](https://github.com/Arishrustami/arkepolo-public)** | Personal AI, memory and robotics | Experimental development |
 
 ### Hermes — Home Infrastructure Node
 
@@ -202,31 +202,26 @@ FINANCE and FORGE are separate divisions with distinct responsibilities, identit
 
 ---
 
-### Arkepolo — Intelligence in the Making
+### Arkepolo — Personal AI and Robotics
 
 <p align="center"><img src="assets/portfolio/arkepolo-mark.png" alt="Arkepolo metallic blue identity mark" width="145"></p>
 
-**An independent research project exploring the architecture of evolving intelligence.**
+I’m building Arkepolo to explore how a personal AI companion could develop a recognizable character while one person retains control over what it remembers and what it may do.
 
-[Arkepolo project website](https://www.arkepolo.com)
+[Public development journal](https://github.com/Arishrustami/arkepolo-public) · [Founder profile](https://arkepolo.com/founder.html) · [Philosophy](https://arkepolo.com/vision.html#philosophy) · [Arkepolo on Medium](https://medium.com/@arkepolo)
 
-Arkepolo has its own metallic blue visual identity, distinct from the emerald-green Hermes ecosystem.
+The project has five foundations: **intelligence, knowledge, memory, personality and motivation**. Motivation raises a practical question for the design. When should a companion take initiative, and when should it ask first?
 
-Arkepolo is an experimental privately operated artificial intelligence system built around four distinct architectural foundations: intelligence, knowledge, memory, and personality. Rather than treating these as one inseparable component, I am exploring how reasoning, organized knowledge, governed memory, and behavioral identity can develop independently and interact through carefully governed interfaces.
-
-The project has reached its first local inference milestone and established an experimental memory governance foundation. Current experimental development focuses on controlled intelligence-memory integration without sacrificing privacy or architectural independence.
+On December 17, 2026, the project recorded local speech recognition, spoken replies and a short conversation on a development laptop. The [robotic body](https://arkepolo.com/body.html) remains a design concept.
 
 <details>
 <summary><b>Explore the philosophy, development history and future embodiment</b></summary>
 
 Intelligence concerns reasoning and problem-solving. Knowledge concerns organized information, provenance and factual understanding. Memory concerns the governed preservation, retrieval and correction of approved experiences and contextual information. Personality is envisioned as a distinct domain of identity, preferences, values and behavioral continuity. Perception and action will eventually extend the system beyond textual interaction.
 
-Arkepolo's memory architecture explores provenance, revision history, knowledge relationships, ownership, privacy and accountability. The current development checkpoint, **The Governance of Memory (v0.2.0-alpha.3)**, records 435 passing automated tests. Controlled integration, durable identity, recovery and production readiness remain ongoing work.
+The Governance of Memory checkpoint (v0.2.0-alpha.3) recorded 435 passing tests for the memory system. Adding 71 adapter tests brought that early total to 506. The [December 17 engineering update](https://github.com/Arishrustami/arkepolo-public#development-status) reports 2,166 passing regression tests across ten suites. These are snapshots at different stages of development.
 
-Subsequent experimental development has established a controlled local intelligence adapter, with 71 additional automated adapter tests and successful live inference experiments. Together with the existing memory regression suite, 506 automated tests have been verified successfully.
-
-An authorized memory retrieval interface has also been implemented. Integrated memory-informed inference and production deployment remain ongoing development objectives.
-
+An authorized memory retrieval interface is in place. Work continues on integrating approved memories into conversation while preserving privacy, correction and deletion controls.
 
 <p align="center"><img src="assets/portfolio/arkepolo-concept.png" alt="Arkepolo creature-inspired physical design concept" width="420"></p>
 <p align="center"><em>Arkepolo — visual concept for future physical embodiment; not a manufactured prototype.</em></p>
@@ -249,7 +244,7 @@ Arkepolo's official website maintains a separate development history, with its f
 
 The website documents the project's official visual identity, foundational philosophy, generational research, and proposed applications. Website milestones remain independent of intelligence software releases.
 
-[Explore Arkepolo](https://www.arkepolo.com)
+[Explore Arkepolo](https://arkepolo.com/)
 
 The project's evolution is preserved in its formal development journals: *The First Awakening* and *The Awakening of Memory*.
 
