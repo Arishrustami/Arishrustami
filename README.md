@@ -71,6 +71,10 @@ Argus observes and organizes network knowledge; Cerberus uses security visibilit
 
 Cerberus is the defensive security initiative within the Hermes ecosystem. It explores how endpoint visibility, network monitoring, security events and operational awareness can be brought together into a coherent defensive environment. Its focus is continuous understanding of security posture rather than dependence on isolated security products.
 
+I designed the rotating dashboard to show both security events and backup power. In the public simulation, you can try an outage, compare reserved power with measured draw, and see how switching off a fictional device changes the total.
+
+[Cerberus project page](https://arishrustami.github.io/cerberus-dashboard/) · [Interactive demo](https://arishrustami.github.io/cerberus-dashboard/demo.html) · [Public repository](https://github.com/Arishrustami/cerberus-dashboard)
+
 <details>
 <summary><b>Explore the defensive engineering direction</b></summary>
 
