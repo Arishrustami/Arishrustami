@@ -33,7 +33,7 @@ Anthropology taught me to pay attention to how people actually use a system. Bus
 
 ### [Hermes — Home Infrastructure Node](https://hermeshomenode.com/)
 
-<p align="center"><img src="assets/portfolio/hermes.png" alt="Hermes Home Infrastructure Node emblem" width="230"></p>
+<p align="center"><a href="https://hermeshomenode.com/"><img src="assets/portfolio/hermes-flagship.png" alt="Flagship project 1: Hermes Home Infrastructure Node. Its five divisions are Argus, Cerberus, Thoth, FORGE and FINANCE." width="100%"></a></p>
 
 **[Official website](https://hermeshomenode.com/) · [Public development journal](https://github.com/Arishrustami/hermes-home-node)**
 
@@ -66,7 +66,7 @@ Future directions include hybrid cloud architectures, selective network routing 
 
 #### Argus — Network Intelligence
 
-<p align="center"><img src="assets/portfolio/argus.png" alt="Argus Hermes Home Node emblem" width="230"></p>
+[Hermes](#hermes--home-infrastructure-node) › Division 01 · Argus
 
 **What changed, and what depends on it?**
 
@@ -83,7 +83,7 @@ I use Argus to describe what belongs on the network. Cerberus helps me investiga
 
 #### Cerberus — Defense Grid
 
-<p align="center"><img src="assets/portfolio/cerberus.png" alt="Cerberus three-headed cyber defense emblem" width="250"></p>
+[Hermes](#hermes--home-infrastructure-node) › Division 02 · Cerberus
 
 **Master the Shadow. Guard the Gate.**
 
@@ -104,7 +104,7 @@ The long-term vision is a defensive system that helps identify meaningful change
 
 #### Thoth — Learning Path
 
-<p align="center"><img src="assets/portfolio/thoth.png" alt="Thoth Learning Path emblem" width="230"></p>
+[Hermes](#hermes--home-infrastructure-node) › Division 03 · Thoth
 
 **What can a learner explain, remember and use?**
 
@@ -123,7 +123,7 @@ Future work includes adaptive learning, mastery-based progression and more indiv
 
 #### FORGE — Hands-on Engineering & Experimentation
 
-<p align="center"><img src="assets/portfolio/forge.png" alt="FORGE practical engineering and experimentation emblem" width="260"></p>
+[Hermes](#hermes--home-infrastructure-node) › Division 04 · FORGE
 
 **What happens when the idea meets the workbench?**
 
@@ -170,7 +170,7 @@ Thoth provides structured educational experiences; FORGE complements it through 
 
 #### FINANCE — Personal Financial Management
 
-<p align="center"><img src="assets/portfolio/finance.png" alt="FINANCE personal financial management emblem" width="260"></p>
+[Hermes](#hermes--home-infrastructure-node) › Division 05 · FINANCE
 
 **What will be available when the next obligation comes due?**
 
@@ -224,7 +224,7 @@ and does not initiate financial transactions.
 
 ### [Arkepolo — Personal AI and Robotics](https://arkepolo.com/)
 
-<p align="center"><img src="assets/portfolio/arkepolo-mark.png" alt="Arkepolo metallic blue identity mark" width="145"></p>
+<p align="center"><a href="https://arkepolo.com/"><img src="assets/portfolio/arkepolo-flagship.png" alt="Flagship project 2: Arkepolo, independent personal AI and robotics research." width="100%"></a></p>
 
 **[Official website](https://arkepolo.com/) · [Public development journal](https://github.com/Arishrustami/arkepolo-public)**
 
