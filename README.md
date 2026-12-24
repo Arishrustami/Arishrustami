@@ -1,8 +1,12 @@
 # Arish Rustami
 
+**Founder of Hermes Home Infrastructure Node and Arkepolo**
+
 **Cloud & Network Engineering · Cybersecurity · Systems Architecture · Intelligent Systems**
 
-I founded [Arkepolo](https://arkepolo.com/founder.html), a personal AI and robotics research project, and [Hermes Home Node](https://hermeshomenode.com), a self-hosted infrastructure project.
+I build systems around two questions. How much of the technology we depend on can we understand, operate and recover ourselves? And what would it take for a personal AI to remember us while leaving us in control of that memory?
+
+The first question guides [Hermes Home Infrastructure Node](https://hermeshomenode.com/). The second guides [Arkepolo](https://arkepolo.com/), my independent AI and robotics research project.
 
 [Digital credentials on Credly](https://www.credly.com/users/arish-rustami) · [Hermes](https://hermeshomenode.com) · [Arkepolo](https://arkepolo.com/)
 
@@ -12,24 +16,30 @@ I founded [Arkepolo](https://arkepolo.com/founder.html), a personal AI and robot
 
 I am pursuing a Bachelor of Science in Cloud and Network Engineering at Western Governors University, specializing in AWS. My professional direction is cloud architecture, with a particular interest in the intersection of secure infrastructure, distributed systems, software engineering, and intelligent technology.
 
-My background in anthropology and business administration informs how I approach engineering: technology is not simply a collection of tools, but an environment shaped by human needs, organizational decisions, and long-term consequences. I put these ideas into practice through an evolving portfolio of privately managed infrastructure, applications, and research projects.
+Anthropology taught me to pay attention to how people actually use a system. Business administration gave me a way to think about the cost of keeping it running. I bring both perspectives to engineering, especially when deciding what to automate, what to keep private and where a person needs the final say.
 
 ## Engineering portfolio
 
-> Hermes connects. Argus observes. Cerberus protects. Thoth teaches. FORGE builds. FINANCE plans. Arkepolo evolves.
+**Project credits · Arish Rustami** — I founded both projects and lead their architecture and development. I conceived and direct the five divisions of Hermes: Argus, Cerberus, Thoth, FORGE and FINANCE.
 
 | Flagship project | Focus | Development stage |
 | --- | --- | --- |
-| **Hermes** | Private infrastructure and specialized service divisions | Operational, evolving |
-| **[Arkepolo](https://github.com/Arishrustami/arkepolo-public)** | Personal AI, memory and robotics | Experimental development |
+| **[Hermes](https://hermeshomenode.com/)** | Home infrastructure and five specialized divisions | Operational, evolving |
+| **[Arkepolo](https://arkepolo.com/)** | Personal AI, memory and robotics | Experimental development |
 
-### Hermes — Home Infrastructure Node
+[Jump to Hermes and its divisions](#hermes--home-infrastructure-node) · [Jump to Arkepolo](#arkepolo--personal-ai-and-robotics)
+
+---
+
+### [Hermes — Home Infrastructure Node](https://hermeshomenode.com/)
 
 <p align="center"><img src="assets/portfolio/hermes.png" alt="Hermes Home Infrastructure Node emblem" width="230"></p>
 
-**The foundation of a connected digital ecosystem.**
+**[Official website](https://hermeshomenode.com/) · [Public development journal](https://github.com/Arishrustami/hermes-home-node)**
 
-Hermes is my privately managed infrastructure environment, designed to bring computing, networking, storage, applications and physical devices into a coherent ecosystem. It is an ongoing practical exploration of enterprise-inspired architecture on a personal scale, where operational reliability matters as much as initial deployment.
+I built Hermes to run my own computing, networking, storage and applications. My test for a design is what happens when a service goes down. Can I tell what depends on it, keep the essential parts running and recover what I need?
+
+That question shaped the five divisions below. They share infrastructure, but each has a specific job and a reason to access particular information.
 
 <details>
 <summary><b>Explore Hermes and its development direction</b></summary>
@@ -40,26 +50,34 @@ Current development includes improving service availability, backup and recovery
 
 Future directions include hybrid cloud architectures, selective network routing through a global gateway, remote infrastructure control, and stronger network segmentation. The long-term objective is an environment that can be managed, understood, and recovered without depending on a single application or external provider.
 
-[Hermes project website](https://hermeshomenode.com)
-
 </details>
 
-The following five initiatives are specialized divisions of **Hermes Home Node**, sharing its infrastructure foundation while retaining distinct responsibilities and identities.
+#### The five divisions of Hermes
+
+> Hermes connects. Argus observes. Cerberus protects. Thoth teaches. FORGE builds. FINANCE plans.
+
+| Hermes division | Responsibility |
+| --- | --- |
+| **[Argus](#argus--network-intelligence)** | Network intelligence, asset inventory and device relationships |
+| **[Cerberus](#cerberus--defense-grid)** | Security monitoring, incident visibility and backup power |
+| **[Thoth](#thoth--learning-path)** | Learning paths, practice and educational progress |
+| **[FORGE](#forge--hands-on-engineering--experimentation)** | Practical engineering, electronics and robotics |
+| **[FINANCE](#finance--personal-financial-management)** | Personal budgeting, financial records and planning |
 
 #### Argus — Network Intelligence
 
 <p align="center"><img src="assets/portfolio/argus.png" alt="Argus Hermes Home Node emblem" width="230"></p>
 
-**Understanding the network beyond connectivity.**
+**What changed, and what depends on it?**
 
-Argus is an infrastructure intelligence initiative focused on turning network information into structured operational knowledge. Its foundation is a centralized inventory and integration architecture intended to describe assets, their relationships and their place within a larger network.
+I designed Argus to give me a working record of the network. A list of connected devices can tell me something is present. To decide whether a change is safe, I also need to know what the device does, where it belongs and which services rely on it. That is why I started with a centralized inventory.
 
 <details>
 <summary><b>Explore the network intelligence roadmap</b></summary>
 
 Future development includes automated asset discovery, topology visualization, configuration awareness, change tracking, and network health analysis. Argus is intended to complement defensive security by making infrastructure easier to understand before decisions are made about it.
 
-Argus observes and organizes network knowledge; Cerberus uses security visibility to help defend the environment. Their roles are complementary, not interchangeable.
+I use Argus to describe what belongs on the network. Cerberus helps me investigate when what I see differs from what I expect.
 
 </details>
 
@@ -69,9 +87,9 @@ Argus observes and organizes network knowledge; Cerberus uses security visibilit
 
 **Master the Shadow. Guard the Gate.**
 
-Cerberus is the defensive security initiative within the Hermes ecosystem. It explores how endpoint visibility, network monitoring, security events and operational awareness can be brought together into a coherent defensive environment. Its focus is continuous understanding of security posture rather than dependence on isolated security products.
+I wanted to see which alerts needed attention without scrolling through a dashboard. I designed Cerberus to rotate through complete views of security events, endpoint status and network traffic. A missing reading needs to be as visible as an alert, because silence can mean a sensor stopped reporting.
 
-I designed the rotating dashboard to show both security events and backup power. In the public simulation, you can try an outage, compare reserved power with measured draw, and see how switching off a fictional device changes the total.
+During a power outage, the question changes: **what can I turn off and still reach the equipment I need?** I brought measured power draw, reserved capacity and protected connections into the same display. You can try that decision in the public simulation using fictional devices.
 
 [Cerberus project page](https://arishrustami.github.io/cerberus-dashboard/) · [Interactive demo](https://arishrustami.github.io/cerberus-dashboard/demo.html) · [Public repository](https://github.com/Arishrustami/cerberus-dashboard)
 
@@ -88,9 +106,9 @@ The long-term vision is a defensive system that helps identify meaningful change
 
 <p align="center"><img src="assets/portfolio/thoth.png" alt="Thoth Learning Path emblem" width="230"></p>
 
-**An architecture for human intellectual development.**
+**What can a learner explain, remember and use?**
 
-Thoth is an evolving educational technology ecosystem that treats learning as a continuous process of curiosity, practice, mastery and reflection. It combines structured learning paths, interactive educational material, daily practice, achievements and personal responsibilities into a cohesive experience.
+I created Thoth to give curiosity a place in a daily routine. A learner can explore a question, practice a skill and return to it later. I want the record of progress to help them see what they can now do independently and where they still need practice.
 
 <details>
 <summary><b>Explore the educational philosophy and learning architecture</b></summary>
@@ -107,9 +125,9 @@ Future work includes adaptive learning, mastery-based progression and more indiv
 
 <p align="center"><img src="assets/portfolio/forge.png" alt="FORGE practical engineering and experimentation emblem" width="260"></p>
 
-**Turning curiosity into tangible creation.**
+**What happens when the idea meets the workbench?**
 
-FORGE is the hands-on engineering and experimentation division of Hermes Home Node. It brings practical STEM learning, electronics, robotics, embedded systems, computing-related projects and prototyping into a dedicated environment for learning through creation.
+I built FORGE as the workshop within Hermes. A learner might start with a question in Thoth, choose components in FORGE and build a prototype. The moment I most want to encourage is when the first attempt fails and the learner can explain what they will test next.
 
 <details>
 
@@ -154,9 +172,9 @@ Thoth provides structured educational experiences; FORGE complements it through 
 
 <p align="center"><img src="assets/portfolio/finance.png" alt="FINANCE personal financial management emblem" width="260"></p>
 
-**Turning financial information into purposeful decisions.**
+**What will be available when the next obligation comes due?**
 
-FINANCE is the dedicated financial organization division of Hermes Home Node, designed to bring accounts, obligations, budgeting, financial goals and planning into a coherent private environment.
+I designed FINANCE around the gap between today’s balance and tomorrow’s commitments. A payment can be affordable in total and still fall due before the funds arrive. That is why I put dates, recurring obligations and reconciliation at the center of the design. I keep receipt recognition subject to human review so a mistaken reading can be corrected before it affects a decision.
 
 <details>
 
@@ -200,19 +218,21 @@ The current alpha foundation is not a production
 replacement for the existing household application
 and does not initiate financial transactions.
 
-FINANCE and FORGE are separate divisions with distinct responsibilities, identities and development paths.
-
 </details>
 
 ---
 
-### Arkepolo — Personal AI and Robotics
+### [Arkepolo — Personal AI and Robotics](https://arkepolo.com/)
 
 <p align="center"><img src="assets/portfolio/arkepolo-mark.png" alt="Arkepolo metallic blue identity mark" width="145"></p>
 
-I’m building Arkepolo to explore how a personal AI companion could develop a recognizable character while one person retains control over what it remembers and what it may do.
+**[Official website](https://arkepolo.com/) · [Public development journal](https://github.com/Arishrustami/arkepolo-public)**
 
-[Public development journal](https://github.com/Arishrustami/arkepolo-public) · [Founder profile](https://arkepolo.com/founder.html) · [Philosophy](https://arkepolo.com/vision.html#philosophy) · [Arkepolo on Medium](https://medium.com/@arkepolo)
+I founded Arkepolo to explore whether a personal AI companion can develop a recognizable character over time while its human partner retains control. A useful memory system must also make room for a person to change their mind. I want them to be able to inspect a memory, correct it or ask for it to be forgotten.
+
+I keep Arkepolo’s research and development history separate from Hermes. Its central questions concern memory, personality and the boundaries of a companion’s initiative.
+
+[Founder profile](https://arkepolo.com/founder.html) · [Philosophy](https://arkepolo.com/vision.html#philosophy) · [Arkepolo on Medium](https://medium.com/@arkepolo)
 
 The project has five foundations: **intelligence, knowledge, memory, personality and motivation**. Motivation raises a practical question for the design. When should a companion take initiative, and when should it ask first?
 
@@ -256,9 +276,11 @@ The project's evolution is preserved in its formal development journals: *The Fi
 
 ## Recent engineering milestones
 
-**Development update — December 17, 2026**
+**Selected work through December 24, 2026**
 
-### Hermes — Infrastructure and operational resilience
+### Hermes Home Infrastructure Node
+
+#### Infrastructure and operational resilience
 
 - Expanded system-health visibility and administrative monitoring.
 - Continued development of backup, recovery, encryption and
@@ -266,21 +288,22 @@ The project's evolution is preserved in its formal development journals: *The Fi
 - Maintained private, self-hosted application infrastructure
   with controlled network access.
 
-### Argus and Cerberus — Network intelligence and defense
+#### Argus and Cerberus — Network intelligence and defense
 
+- Published the [Cerberus dashboard and outage simulation](https://arishrustami.github.io/cerberus-dashboard/demo.html) with fictional readings and [five dashboard screenshots](https://arishrustami.github.io/cerberus-dashboard/#gallery).
 - Continued development of network inventory, infrastructure
   awareness and centralized security visibility.
 - Validated selected automated endpoint-response workflows
   within an authorized laboratory environment.
 
-### Thoth — Centralized learning architecture
+#### Thoth — Centralized learning architecture
 
 - Developed centralized educational progression and
   achievement-governance mechanisms.
 - Extended daily practice, responsibilities and structured
   learning workflows.
 
-### FORGE — Practical engineering
+#### FORGE — Practical engineering
 
 - Expanded the engineering component inventory and robotics
   learning environment.
@@ -288,7 +311,7 @@ The project's evolution is preserved in its formal development journals: *The Fi
 - Continued practical AI Bot project development and
   integration with the wider educational ecosystem.
 
-### FINANCE — Interactive financial software
+#### FINANCE — Interactive financial software
 
 - Implemented authenticated account-balance reconciliation.
 - Developed local receipt OCR, suggested item categorization,
@@ -301,6 +324,8 @@ The project's evolution is preserved in its formal development journals: *The Fi
 The interactive V2 module is preserved in a private source
 repository. Receipt recognition remains experimental and
 requires human verification.
+
+---
 
 ### Arkepolo — Intelligent systems research
 
@@ -340,27 +365,35 @@ work. They do not imply commercial or production readiness.
 
 ## Engineering philosophy
 
-I believe a system should be understood not only by what it does, but by how its parts relate, how it responds to failure, and how responsibly it handles the information entrusted to it.
+I judge a design by what the person using it can do when something goes wrong. In Hermes, that might mean finding the last reliable reading before a sensor failed. In Arkepolo, it might mean correcting a memory that no longer reflects what someone wants the system to know.
 
-My approach emphasizes **architectural independence, controlled interoperability, privacy, resilience, and human-centered design**. Components should have clear responsibilities and communicate through intentional boundaries rather than depend on unrestricted access to one another. Security should be designed into the foundation, not added after the fact.
+I give each component a clear responsibility and limit what it can access. When a decision could interrupt a service, change a financial record or retain personal information, I want the person affected to understand the consequence and have a way to intervene.
 
 I favor incremental development: establish a foundation, test assumptions, preserve evidence, and build upon verified milestones. Documentation is part of that process. I want the evolution of a system to remain understandable long after its initial implementation.
 
 ## Research and future development
 
-My current roadmap connects the projects through several long-term research directions:
+### Hermes Home Infrastructure Node
 
-- **Infrastructure:** hybrid cloud, distributed services, secure connectivity, automated network management and recovery engineering.
-- **Security:** coordinated defensive monitoring, stronger isolation and privacy-preserving system integration.
-- **Intelligent systems:** governed memory integration, personality architecture, communication, perception and cooperating specialized agents.
-- **Education and hardware:** adaptive learning, achievement governance, interactive skill-development experiments (including the KeyQuest concept), embedded systems and robotics, including an emerging component inventory for practical experimentation.
+I plan to test how services recover across local and cloud infrastructure, improve how Argus and Cerberus explain network changes, and explore how Thoth can recognize skills demonstrated in FORGE. KeyQuest is one concept for interactive practice. For FINANCE, I want to make the assumptions behind a forecast easier to inspect.
 
-These are planned research directions; they are not represented as completed capabilities.
+### Arkepolo
+
+I want to study how an approved memory should influence a later conversation, when a companion should ask before acting and how changes in perception or physical embodiment might affect those boundaries. These are research questions for future development.
 
 ## Development chronicles
 
-I maintain technical documentation and development journals to preserve architectural decisions, experiments, validation results and the history of each system. Arkepolo's first two volumes, *The First Awakening* and *The Awakening of Memory*, document the transition from a local intelligence foundation to governed memory infrastructure. Selected public documentation may be shared as the projects mature; private operational records remain separate.
+I keep separate journals so readers can trace a decision back to the question, experiment or test that informed it.
+
+- **[Hermes development history](https://github.com/Arishrustami/hermes-home-node/blob/main/CHANGELOG.md)** records selected milestones across the platform and its five divisions. Operational records stay private.
+- **[Arkepolo development journal](https://github.com/Arishrustami/arkepolo-public)** follows the AI research. The first two volumes, *The First Awakening* and *The Awakening of Memory*, document the move from local intelligence to a system for governing memory.
 
 ## Professional vision
 
-My goal is to become an architect of secure, resilient systems that can evolve without losing their coherence. I want to understand technology across its layers, from physical infrastructure to the applications and intelligent systems that depend on it, and build environments that support human independence, learning and creativity.
+My goal is to become a cloud architect who can follow a decision from a physical connection all the way to the person relying on an application. Hermes gives me a place to practice that responsibility today. Arkepolo lets me explore what it might mean when the application can remember, learn and take initiative.
+
+---
+
+**Arish Rustami · Founder, Hermes Home Infrastructure Node and Arkepolo**
+
+I lead the architecture, design and development of both projects and all five Hermes divisions. I use AI-assisted tools in development and writing. Credit for third-party software and research belongs to the original creators. Trademarks belong to their respective owners.
